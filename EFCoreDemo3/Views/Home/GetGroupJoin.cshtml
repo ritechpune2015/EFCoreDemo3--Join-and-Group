@@ -1,0 +1,29 @@
+﻿@model IEnumerable<AreaSummaryVM>
+<!DOCTYPE html>
+    <html>
+    <head>
+        <title></title>
+    </head>
+    <body> 
+       <h2> Area Summary List </h2>
+       <table>
+           <thead>
+               <tr>
+                   <td> Area Name </td>
+                   <td> No Emps </td>
+                   <td> Total Salary</td>
+               </tr>
+           </thead>
+           <tbody>
+            @foreach (var temp in Model)
+            {
+             <tr>
+                 <td> @temp.AreaName</td>
+                 <td>@temp.NoEmps</td>
+                 <td>@temp.TotalSalary</td>
+             </tr>    
+            }
+        </tbody>
+       </table>
+    </body>
+    </html>

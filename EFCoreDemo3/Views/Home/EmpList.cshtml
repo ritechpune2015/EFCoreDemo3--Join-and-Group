@@ -1,0 +1,33 @@
+﻿@model IEnumerable<EmpVM>
+<!DOCTYPE html>
+    <html>
+    <head>
+        <title></title>
+    </head>
+    <body>
+      <h2> Emp List </h2>
+      <table>
+          <tr>
+              <th> Emp ID</th>
+              <th> Emp Name </th>
+              <th> Email ID</th>
+              <th> Mobile No </th>
+              <th> Salary </th>
+              <th> Dept Name</th>
+              <th> Area Name</th>
+          </tr>
+        @foreach (var temp in Model)
+        {
+           <tr>
+               <td>@temp.EID</td>
+               <td>@temp.EName</td>
+               <td>@temp.Email</td>
+               <td>@temp.MNo</td>
+               <td>@temp.Sal</td>
+               <td>@temp.DName</td>
+               <td>@temp.AreaName</td>
+           </tr>    
+        }
+    </table>
+    </body>
+    </html>

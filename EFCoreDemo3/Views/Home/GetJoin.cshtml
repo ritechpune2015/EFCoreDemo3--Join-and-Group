@@ -1,0 +1,31 @@
+﻿@model IEnumerable<ABVM>
+<!DOCTYPE html>
+    <html>
+    <head>
+        <title></title>
+    </head>
+    <body>
+      <h2> AB VM </h2>
+      <table>
+          <thead>
+              <tr>
+                  <th> AID </th>
+                  <th> AName </th>
+                  <th> BID </th>
+                  <th> BName </th>
+              </tr>
+          </thead>
+          <tbody>
+            @foreach (var temp in Model)
+            {
+               <tr>
+                   <td>@temp.AID</td>
+                   <td>@temp.AName</td>
+                   <td>@temp.BID</td>
+                   <td>@temp.BName</td>
+               </tr>    
+            }
+        </tbody>
+      </table>
+    </body>
+    </html>
